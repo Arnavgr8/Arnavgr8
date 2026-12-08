@@ -1,6 +1,6 @@
 # Hey, I'm Arnav Malhotra 👋
 
-### Computer Science Undergraduate | Python Developer | Backend & Software Development
+### Computer Science and Engineering Student| Python Developer | Backend & Software Development
 
 I'm a Computer Science undergraduate at **Vivekananda Institute of Professional Studies (VIPS), New Delhi**, interested in building practical software applications and exploring how technology can solve real-world problems.
 
